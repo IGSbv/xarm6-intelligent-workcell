@@ -1,0 +1,10 @@
+FAILURE_SENSITIVITY payload_4kg / Estimated_payload_CTC h=0.0025
+FAILURE_SENSITIVITY reduced_torque_limits / PID h=0.0025
+FAILURE_SENSITIVITY reduced_torque_limits / Computed_torque h=0.0025
+FAILURE_SENSITIVITY reduced_torque_limits / Estimated_payload_CTC h=0.0025
+FAILURE_SENSITIVITY_COMPLETE 4/4 classifications persist
+FAILURE_SENSITIVITY payload_4kg / Estimated_payload_CTC h=0.0025
+FAILURE_SENSITIVITY reduced_torque_limits / PID h=0.0025
+FAILURE_SENSITIVITY reduced_torque_limits / Computed_torque h=0.0025
+FAILURE_SENSITIVITY reduced_torque_limits / Estimated_payload_CTC h=0.0025
+FAILURE_SENSITIVITY_COMPLETE 4/4 classifications persist

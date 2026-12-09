@@ -1,0 +1,11 @@
+Project C:\Users\SBV\Desktop\6dof | MATLAB 26.1.0.3346908 (R2026a) Update 5 | seed 731
+    maxDiscretePoleMagnitude: 0.9938
+              maxDampingRate: 138.3955
+                          Ts: 0.0100
+                  massMatrix: [6×6 double]
+
+    maxDiscretePoleMagnitude: 0.9940
+              maxDampingRate: 69.1977
+                          Ts: 0.0100
+                  massMatrix: [6×6 double]
+

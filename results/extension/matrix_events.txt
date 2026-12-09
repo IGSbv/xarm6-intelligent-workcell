@@ -1,0 +1,82 @@
+no_obstacles_zero_payload | failed:goal_not_reached
+no_obstacles_zero_payload | success
+no_obstacles_zero_payload | success
+static_pillar_zero_payload | success
+static_pillar_zero_payload | success
+static_pillar_zero_payload | success
+static_rand1_zero_payload | success
+static_rand1_zero_payload | success
+static_rand1_zero_payload | success
+static_rand2_zero_payload | failed:goal_not_reached
+static_rand2_zero_payload | success
+static_rand2_zero_payload | success
+static_rand3_zero_payload | success
+static_rand3_zero_payload | success
+static_rand3_zero_payload | success
+static_rand4_zero_payload | failed:goal_not_reached
+static_rand4_zero_payload | success
+static_rand4_zero_payload | success
+static_pillar_unknown_payload | success
+static_pillar_unknown_payload | failed:goal_not_reached
+static_pillar_unknown_payload | success
+static_rand1_unknown_payload | failed:goal_not_reached
+static_rand1_unknown_payload | failed:goal_not_reached
+static_rand1_unknown_payload | success
+static_rand2_unknown_payload | success
+static_rand2_unknown_payload | failed:goal_not_reached
+static_rand2_unknown_payload | success
+static_rand3_unknown_payload | failed:goal_not_reached
+static_rand3_unknown_payload | failed:goal_not_reached
+static_rand3_unknown_payload | success
+static_rand4_unknown_payload | success
+static_rand4_unknown_payload | failed:goal_not_reached
+static_rand4_unknown_payload | success
+new_obstacle_during_execution | failed:goal_not_reached
+    t=0.64 add_box newpillar
+    t=0.74 path invalidated by perception update -> braking
+    t=1.47 replanned, resuming
+new_obstacle_during_execution | failed:goal_not_reached
+    t=0.64 add_box newpillar
+    t=0.74 path invalidated by perception update -> braking
+    t=1.47 replanned, resuming
+new_obstacle_during_execution | success
+    t=0.64 add_box newpillar
+    t=0.74 path invalidated by perception update -> braking
+    t=1.47 replanned, resuming
+new_obstacle_ABLATION_no_reaction | success
+    t=0.64 add_box newpillar
+torque_constrained_retimed | failed:goal_not_reached
+torque_constrained_retimed | failed:goal_not_reached
+torque_constrained_retimed | success
+torque_constrained_ABLATION_no_feasibility_check | failed:goal_not_reached
+torque_constrained_ABLATION_no_feasibility_check | success
+payload_0.5kg | failed:goal_not_reached
+payload_0.5kg | failed:goal_not_reached
+payload_0.5kg | success
+payload_1.5kg | failed:goal_not_reached
+payload_1.5kg | failed:goal_not_reached
+payload_1.5kg | success
+payload_2.5kg | failed:goal_not_reached
+payload_2.5kg | failed:goal_not_reached
+payload_2.5kg | success
+payload_3kg | failed:goal_not_reached
+payload_3kg | failed:goal_not_reached
+payload_3kg | success
+payload_step_0p5_to_2p5kg_at_1s | failed:goal_not_reached
+    t=1.00 payload -> 2.50 kg (unannounced)
+payload_step_0p5_to_2p5kg_at_1s | failed:goal_not_reached
+    t=1.00 payload -> 2.50 kg (unannounced)
+payload_step_0p5_to_2p5kg_at_1s | success
+    t=1.00 payload -> 2.50 kg (unannounced)
+unreachable_goal | rejected:ik_unreachable
+    t=0.00 plan rejected: ik_unreachable
+goal_below_table | rejected:ik_violates_joint_limits
+    t=0.00 plan rejected: ik_violates_joint_limits
+goal_inside_obstacle | rejected:goal_in_collision
+    t=0.00 plan rejected: goal_in_collision
+start_inside_obstacle | rejected:start_in_collision
+    t=0.00 plan rejected: start_in_collision
+static_torque_infeasible_5kg | rejected:infeasible_static_torque
+    t=0.00 plan rejected: infeasible_static_torque
+near_singular_orientation_goal | rejected:ik_near_singular
+    t=0.00 plan rejected: ik_near_singular

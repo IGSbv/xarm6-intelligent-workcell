@@ -1,0 +1,20 @@
+LIVE_MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\xarm6_live_control.slx
+LIVE_BENCH ode3 h=0.0050 wall=15.030 sim=5.000 stateDiff=0 torqueDiff=0 stop=0
+LIVE_MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\xarm6_live_control.slx
+LIVE_BENCH ode3 h=0.0100 wall=6.871 sim=5.000 stateDiff=0.000751309 torqueDiff=6.01472e-06 stop=0
+LIVE_MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\xarm6_live_control.slx
+LIVE_BENCH ode4 h=0.0100 wall=8.007 sim=5.000 stateDiff=0.00127853 torqueDiff=1.29658e-05 stop=0
+
+ans = 
+
+  1×3 struct array with fields:
+
+    solver
+    step_s
+    simDuration_s
+    wallDuration_s
+    maxStateDifference
+    maxTorqueDifference_Nm
+    finite
+    stopGuard
+

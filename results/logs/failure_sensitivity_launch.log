@@ -1,0 +1,19 @@
+Project C:\Users\SBV\Desktop\6dof | MATLAB 26.1.0.3346908 (R2026a) Update 5 | seed 731
+FAILURE_SENSITIVITY payload_4kg / Estimated_payload_CTC h=0.0025
+FAILURE_SENSITIVITY reduced_torque_limits / PID h=0.0025
+FAILURE_SENSITIVITY reduced_torque_limits / Computed_torque h=0.0025
+FAILURE_SENSITIVITY reduced_torque_limits / Estimated_payload_CTC h=0.0025
+FAILURE_SENSITIVITY_COMPLETE 4/4 classifications persist
+
+ans =
+
+  4×9 table
+
+           Scenario                  Controller           CoarseStep_s    FineStep_s    CoarseMaxSpeed_rad_s    FineMaxSpeed_rad_s    FinePositionViolationSamples    FineMaxError_rad    FailurePersists
+    _______________________    _______________________    ____________    __________    ____________________    __________________    ____________________________    ________________    _______________
+
+    "payload_4kg"              "Estimated_payload_CTC"       0.005          0.0025             7.1425                 7.1403                        0                      1.1336                1       
+    "reduced_torque_limits"    "PID"                         0.005          0.0025             1.9482                 1.9482                       37                     0.96889                1       
+    "reduced_torque_limits"    "Computed_torque"             0.005          0.0025              9.522                  9.522                      102                      1.5346                1       
+    "reduced_torque_limits"    "Estimated_payload_CTC"       0.005          0.0025             10.406                 10.407                      104                      2.0376                1       
+

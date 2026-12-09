@@ -1,0 +1,74 @@
+REUSE nominal_no_payload_PID
+REUSE nominal_no_payload_PID_gravity
+REUSE nominal_no_payload_Computed_torque
+REUSE nominal_no_payload_Estimated_payload_CTC
+WORKER 1 RUN payload_2kg_PID
+DONE payload_2kg_PID meanRMSE 0.0226919 maxError 0.236678 sat 0 massError NaN wall 37.1s
+WORKER 1 RUN payload_2kg_PID_gravity
+DONE payload_2kg_PID_gravity meanRMSE 0.0147744 maxError 0.152154 sat 0 massError NaN wall 39.3s
+WORKER 1 RUN payload_2kg_Computed_torque
+DONE payload_2kg_Computed_torque meanRMSE 0.0410093 maxError 0.239383 sat 0 massError NaN wall 43.0s
+WORKER 1 RUN payload_2kg_Estimated_payload_CTC
+DONE payload_2kg_Estimated_payload_CTC meanRMSE 0.00909519 maxError 0.190146 sat 0.0016667 massError 0.0001347 wall 45.3s
+WORKER 1 RUN wrong_nominal_payload_PID
+DONE wrong_nominal_payload_PID meanRMSE 0.0226919 maxError 0.236678 sat 0 massError NaN wall 28.5s
+WORKER 1 RUN wrong_nominal_payload_PID_gravity
+DONE wrong_nominal_payload_PID_gravity meanRMSE 0.00823252 maxError 0.0848039 sat 0 massError NaN wall 37.1s
+WORKER 1 RUN wrong_nominal_payload_Computed_torque
+DONE wrong_nominal_payload_Computed_torque meanRMSE 0.00701161 maxError 0.0354732 sat 0 massError NaN wall 42.5s
+WORKER 1 RUN wrong_nominal_payload_Estimated_payload_CTC
+DONE wrong_nominal_payload_Estimated_payload_CTC meanRMSE 0.000735429 maxError 0.0155472 sat 0 massError 5.3767e-06 wall 46.0s
+WORKER 1 RUN reduced_torque_limits_PID
+DONE reduced_torque_limits_PID meanRMSE 0.0713904 maxError 1.00869 sat 0.29958 massError NaN wall 27.4s
+WORKER 1 RUN reduced_torque_limits_PID_gravity
+DONE reduced_torque_limits_PID_gravity meanRMSE 0.0660298 maxError 0.983496 sat 0.32458 massError NaN wall 39.5s
+WORKER 1 RUN reduced_torque_limits_Computed_torque
+DONE reduced_torque_limits_Computed_torque meanRMSE 0.439903 maxError 1.89168 sat 0.25833 massError NaN wall 40.7s
+WORKER 1 RUN reduced_torque_limits_Estimated_payload_CTC
+DONE reduced_torque_limits_Estimated_payload_CTC meanRMSE 0.471775 maxError 2.11222 sat 0.26083 massError 0.032696 wall 44.0s
+WORKER 1 RUN plant_parameter_mismatch_PID
+DONE plant_parameter_mismatch_PID meanRMSE 0.0231459 maxError 0.239698 sat 0 massError NaN wall 31.6s
+WORKER 1 RUN plant_parameter_mismatch_PID_gravity
+DONE plant_parameter_mismatch_PID_gravity meanRMSE 0.0150999 maxError 0.156027 sat 0 massError NaN wall 36.4s
+WORKER 1 RUN plant_parameter_mismatch_Computed_torque
+WORKER 1 RUN nominal_no_payload_PID
+DONE nominal_no_payload_PID meanRMSE 0.0121136 maxError 0.0806243 sat 0 massError NaN wall 39.3s
+WORKER 1 RUN nominal_no_payload_PID_gravity
+DONE nominal_no_payload_PID_gravity meanRMSE 0.00122266 maxError 0.0102844 sat 0 massError NaN wall 37.0s
+WORKER 1 RUN nominal_no_payload_Computed_torque
+DONE nominal_no_payload_Computed_torque meanRMSE 3.04035e-05 maxError 0.000392023 sat 0 massError NaN wall 36.3s
+WORKER 1 RUN nominal_no_payload_Estimated_payload_CTC
+DONE nominal_no_payload_Estimated_payload_CTC meanRMSE 3.0962e-05 maxError 0.000394251 sat 0 massError 2.5719e-05 wall 39.8s
+WORKER 1 RUN payload_2kg_PID
+DONE payload_2kg_PID meanRMSE 0.0231676 maxError 0.235752 sat 0 massError NaN wall 29.7s
+WORKER 1 RUN payload_2kg_PID_gravity
+DONE payload_2kg_PID_gravity meanRMSE 0.0146765 maxError 0.151273 sat 0 massError NaN wall 39.4s
+WORKER 1 RUN payload_2kg_Computed_torque
+DONE payload_2kg_Computed_torque meanRMSE 0.0526956 maxError 0.2768 sat 0 massError NaN wall 37.6s
+WORKER 1 RUN payload_2kg_Estimated_payload_CTC
+DONE payload_2kg_Estimated_payload_CTC meanRMSE 0.00902779 maxError 0.189584 sat 0 massError 4.904e-05 wall 42.5s
+WORKER 1 RUN wrong_nominal_payload_PID
+DONE wrong_nominal_payload_PID meanRMSE 0.0231676 maxError 0.235752 sat 0 massError NaN wall 30.8s
+WORKER 1 RUN wrong_nominal_payload_PID_gravity
+DONE wrong_nominal_payload_PID_gravity meanRMSE 0.00818674 maxError 0.0839077 sat 0 massError NaN wall 37.9s
+WORKER 1 RUN wrong_nominal_payload_Computed_torque
+DONE wrong_nominal_payload_Computed_torque meanRMSE 0.00804732 maxError 0.0400104 sat 0 massError NaN wall 35.7s
+WORKER 1 RUN wrong_nominal_payload_Estimated_payload_CTC
+DONE wrong_nominal_payload_Estimated_payload_CTC meanRMSE 0.000878 maxError 0.015488 sat 0 massError 1.8746e-05 wall 41.8s
+WORKER 1 RUN reduced_torque_limits_PID
+DONE reduced_torque_limits_PID meanRMSE 0.0704413 maxError 0.968896 sat 0.34708 massError NaN wall 30.1s
+WORKER 1 RUN reduced_torque_limits_PID_gravity
+DONE reduced_torque_limits_PID_gravity meanRMSE 0.0658145 maxError 0.965803 sat 0.36292 massError NaN wall 35.9s
+WORKER 1 RUN reduced_torque_limits_Computed_torque
+DONE reduced_torque_limits_Computed_torque meanRMSE 0.32746 maxError 1.53457 sat 0.59875 massError NaN wall 34.4s
+WORKER 1 RUN reduced_torque_limits_Estimated_payload_CTC
+DONE reduced_torque_limits_Estimated_payload_CTC meanRMSE 0.317638 maxError 2.03763 sat 0.60708 massError 0.021764 wall 43.0s
+WORKER 1 RUN plant_parameter_mismatch_PID
+DONE plant_parameter_mismatch_PID meanRMSE 0.0237147 maxError 0.238765 sat 0 massError NaN wall 29.1s
+WORKER 1 RUN plant_parameter_mismatch_PID_gravity
+DONE plant_parameter_mismatch_PID_gravity meanRMSE 0.015151 maxError 0.15514 sat 0 massError NaN wall 36.5s
+WORKER 1 RUN plant_parameter_mismatch_Computed_torque
+DONE plant_parameter_mismatch_Computed_torque meanRMSE 0.0525994 maxError 0.274373 sat 0 massError NaN wall 36.4s
+WORKER 1 RUN plant_parameter_mismatch_Estimated_payload_CTC
+DONE plant_parameter_mismatch_Estimated_payload_CTC meanRMSE 0.00944476 maxError 0.187326 sat 0 massError 0.12331 wall 42.0s
+WORKER_COMPLETE 1

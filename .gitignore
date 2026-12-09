@@ -1,0 +1,10 @@
+.codex/
+__pycache__/
+*.slxc
+slprj/
+deliverables/
+
+# Generated simulation run data (~166 MB of .mat/.csv); kept locally, not in git
+results/data/
+results/development_integral_ctc/
+results/rejected_runs/

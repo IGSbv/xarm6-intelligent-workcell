@@ -1,0 +1,30 @@
+ROBOT VALIDATION
+--------------------
+Robot: (8 bodies)
+
+ Idx            Body Name                 Joint Name                 Joint Type            Parent Name(Idx)   Children Name(s)
+ ---            ---------                 ----------                 ----------            ----------------   ----------------
+   1            link_base                world_joint                      fixed                    world(0)   link1(2)  
+   2                link1                     joint1                   revolute                link_base(1)   link2(3)  
+   3                link2                     joint2                   revolute                    link1(2)   link3(4)  
+   4                link3                     joint3                   revolute                    link2(3)   link4(5)  
+   5                link4                     joint4                   revolute                    link3(4)   link5(6)  
+   6                link5                     joint5                   revolute                    link4(5)   link6(7)  
+   7                link6                     joint6                   revolute                    link5(6)   study_payload(8)  
+   8        study_payload        study_payload_fixed                      fixed                    link6(7)   
+--------------------
+      minimumMassMatrixEigenvalue: 1.3566e-04
+          massMatrixSymmetryError: 0
+              inverseForwardError: 4.9405e-14
+    potentialGradientGravityError: 7.0879e-09
+         payloadAffineTorqueError: 1.0658e-14
+                    homeTransform: [4×4 double]
+                           MATLAB: '26.1.0.3346908 (R2026a) Update 5'
+                             seed: 731
+
+ROBOT_VALIDATION_PASSED
+Controller math checks passed: affine residual 3.55e-15 N*m; sensitivity squared 251; aligned anti-windup residual 0 rad*s; PID integral 14.06 -> 12.94; CTC integral independence 0 N*m; limited mass step 0.02 kg.
+CLEAN_SESSION_MODEL_OPEN_UPDATE_PASSED
+SEEDED_REPRODUCTION_PASSED max difference 0
+[Warning: The video's width and height has been padded to be a multiple of two as required by the H.264 codec.] 
+FINAL_EXECUTION_REPRODUCTION_VERIFICATION_PASSED: PASS_WITH_INFEASIBLE_RUNS

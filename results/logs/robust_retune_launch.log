@@ -1,0 +1,29 @@
+Project C:\Users\SBV\Desktop\6dof | MATLAB 26.1.0.3346908 (R2026a) Update 5 | seed 731
+MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\six_dof_control.slx
+ROBUST_TUNE mode1 scale0.75 mass4
+ROBUST_TUNE mode1 scale1 mass4
+ROBUST_TUNE mode1 scale1.3 mass4
+ROBUST_TUNE mode2 scale0.75 mass4
+ROBUST_TUNE mode2 scale1 mass4
+ROBUST_TUNE mode2 scale1.3 mass4
+ROBUST_TUNE mode3 scale1 mass0
+ROBUST_TUNE mode3 scale1 mass1
+ROBUST_TUNE mode3 scale1 mass4
+ADAPTIVE_TRAINING_SPEED_CHECK scale1
+ADAPTIVE_TRAINING peakSpeed 1.0849 maxError 0.34205 finalMass 4
+ROBUST_TUNE mode3 scale4 mass0
+ROBUST_TUNE mode3 scale4 mass1
+ROBUST_TUNE mode3 scale4 mass4
+ADAPTIVE_TRAINING_SPEED_CHECK scale4
+ADAPTIVE_TRAINING peakSpeed 1.8594 maxError 0.4073 finalMass 4
+ROBUST_TUNE mode3 scale9 mass0
+ROBUST_TUNE mode3 scale9 mass1
+ROBUST_TUNE mode3 scale9 mass4
+ADAPTIVE_TRAINING_SPEED_CHECK scale9
+ADAPTIVE_TRAINING peakSpeed 2.0052 maxError 0.38261 finalMass 4
+ROBUST_TUNE mode3 scale16 mass0
+ROBUST_TUNE mode3 scale16 mass1
+ROBUST_TUNE mode3 scale16 mass4
+ADAPTIVE_TRAINING_SPEED_CHECK scale16
+ADAPTIVE_TRAINING peakSpeed 1.8875 maxError 0.30792 finalMass 4
+PAYLOAD_ROBUST_TUNING_COMPLETE

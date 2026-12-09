@@ -1,0 +1,17 @@
+{Error using slprivate
+Incorrect usage of Simulink.BlockDiagram.deleteContents. The input must be a block diagram name or handle.
+
+Error in Simulink.BlockDiagram.deleteContents
+
+Error in build_live_model>subsystem (line 129)
+Simulink.BlockDiagram.deleteContents(path);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Error in build_live_model (line 17)
+targets=[mdl '/Joint_Targets']; subsystem(targets,[40 520 175 625]);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ - Show complete stack trace
+} 
+[Warning: Unable to close the model 'xarm6_live_control' because it has been changed. To save changes, use close_system('xarm6_live_control',1). To discard changes, use
+close_system('xarm6_live_control',0).] 
+[Warning: Save contents of model workspace before closing?
+
+ The model workspace's data source is file "".] 

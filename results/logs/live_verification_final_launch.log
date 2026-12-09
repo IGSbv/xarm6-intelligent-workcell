@@ -1,0 +1,36 @@
+LIVE_MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\xarm6_live_control.slx
+LIVE_JOINT_TARGET_CHANGE at 0.400
+LIVE_HOLD at 2.038
+LIVE_MOVE at 3.020
+LIVE_HOME at 3.620
+RUNTIME_TUNING_HOLD_HOME_PASSED, running pace 0.6982
+CONSTRAINT_STOP_PASSED at t=0.02
+LIVE_MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\xarm6_live_control.slx
+LIVE_MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\xarm6_live_control.slx
+LIVE_CONTROL_VERIFICATION_PASSED
+
+ans = 
+
+  struct with fields:
+
+                         status: 'PASS'
+           nativeSliderBindings: 6
+            runtimeTuningEvents: 4
+              allSixJointsMoved: 1
+                    holdAndHome: 'PASS'
+               homeMaxError_rad: 3.4604e-04
+           simulationDuration_s: 8
+            requestedPacingRate: 1
+            observedRunningPace: 0.6982
+            observedPaceAfter1s: 0.7428
+         controllerSampleTime_s: 0.0200
+         plantIntegrationStep_s: 0.0100
+           maxActualSpeed_rad_s: 0.2424
+           maxTrackingError_deg: 0.2779
+         governorMaxSpeed_rad_s: 0.3500
+        governorMaxAccel_rad_s2: 0.6000
+             constraintStopTest: 'PASS'
+          graphicsRunWallTime_s: 24.3814
+    graphicsObservedPaceAfter1s: 0.7876
+                     live3DView: 'PASS'
+

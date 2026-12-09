@@ -1,0 +1,32 @@
+Project C:\Users\SBV\Desktop\6dof | MATLAB 26.1.0.3346908 (R2026a) Update 5 | seed 731
+REUSE payload_0p5kg_PID
+REUSE payload_0p5kg_PID_gravity
+WORKER 2 RUN payload_0p5kg_Computed_torque
+DONE payload_0p5kg_Computed_torque meanRMSE 0.0121437 maxError 0.0691887 sat 0 massError NaN wall 50.6s
+WORKER 2 RUN payload_0p5kg_Estimated_payload_CTC
+DONE payload_0p5kg_Estimated_payload_CTC meanRMSE 0.00222484 maxError 0.0499487 sat 0 massError 3.4619e-06 wall 48.0s
+WORKER 2 RUN payload_4kg_PID
+DONE payload_4kg_PID meanRMSE 0.0400212 maxError 0.260905 sat 0.15833 massError NaN wall 30.3s
+WORKER 2 RUN payload_4kg_PID_gravity
+DONE payload_4kg_PID_gravity meanRMSE 0.0333686 maxError 0.228539 sat 0.16167 massError NaN wall 37.0s
+WORKER 2 RUN payload_4kg_Computed_torque
+DONE payload_4kg_Computed_torque meanRMSE 0.0654043 maxError 0.3753 sat 0.011667 massError NaN wall 39.7s
+WORKER 2 RUN payload_4kg_Estimated_payload_CTC
+DONE payload_4kg_Estimated_payload_CTC meanRMSE 0.207347 maxError 1.22407 sat 0.1025 massError 0.0032141 wall 47.9s
+WORKER 2 RUN disturbance_pulse_PID
+DONE disturbance_pulse_PID meanRMSE 0.0239811 maxError 0.236678 sat 0 massError NaN wall 29.4s
+WORKER 2 RUN disturbance_pulse_PID_gravity
+DONE disturbance_pulse_PID_gravity meanRMSE 0.0164335 maxError 0.152154 sat 0 massError NaN wall 37.5s
+WORKER 2 RUN disturbance_pulse_Computed_torque
+DONE disturbance_pulse_Computed_torque meanRMSE 0.0426952 maxError 0.290703 sat 0 massError NaN wall 40.5s
+WORKER 2 RUN disturbance_pulse_Estimated_payload_CTC
+DONE disturbance_pulse_Estimated_payload_CTC meanRMSE 0.0129472 maxError 0.190146 sat 0.0016667 massError 0.0013341 wall 45.7s
+WORKER 2 RUN noisy_sensors_PID
+DONE noisy_sensors_PID meanRMSE 0.0226918 maxError 0.236795 sat 0 massError NaN wall 31.3s
+WORKER 2 RUN noisy_sensors_PID_gravity
+DONE noisy_sensors_PID_gravity meanRMSE 0.0147733 maxError 0.152269 sat 0 massError NaN wall 35.8s
+WORKER 2 RUN noisy_sensors_Computed_torque
+DONE noisy_sensors_Computed_torque meanRMSE 0.0410116 maxError 0.23922 sat 0 massError NaN wall 43.7s
+WORKER 2 RUN noisy_sensors_Estimated_payload_CTC
+DONE noisy_sensors_Estimated_payload_CTC meanRMSE 0.00909865 maxError 0.190167 sat 0.0016667 massError 0.00051475 wall 43.9s
+WORKER 2 RUN cartesian_circle_PID

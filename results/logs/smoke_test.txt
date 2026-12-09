@@ -1,0 +1,71 @@
+ROBOT VALIDATION
+--------------------
+Robot: (8 bodies)
+
+ Idx            Body Name                 Joint Name                 Joint Type            Parent Name(Idx)   Children Name(s)
+ ---            ---------                 ----------                 ----------            ----------------   ----------------
+   1            link_base                world_joint                      fixed                    world(0)   link1(2)  
+   2                link1                     joint1                   revolute                link_base(1)   link2(3)  
+   3                link2                     joint2                   revolute                    link1(2)   link3(4)  
+   4                link3                     joint3                   revolute                    link2(3)   link4(5)  
+   5                link4                     joint4                   revolute                    link3(4)   link5(6)  
+   6                link5                     joint5                   revolute                    link4(5)   link6(7)  
+   7                link6                     joint6                   revolute                    link5(6)   study_payload(8)  
+   8        study_payload        study_payload_fixed                      fixed                    link6(7)   
+--------------------
+      minimumMassMatrixEigenvalue: 1.3571e-04
+          massMatrixSymmetryError: 0
+              inverseForwardError: 9.7922e-14
+    potentialGradientGravityError: 1.2370e-08
+         payloadAffineTorqueError: 1.0658e-14
+                    homeTransform: [4×4 double]
+                           MATLAB: '26.1.0.3346908 (R2026a) Update 5'
+                             seed: 731
+
+ROBOT_VALIDATION_PASSED
+{Error using build_model (line 15)
+Error evaluating the initialization for MATLAB S-Function 'controller_sfun'. The following is the MATLAB call stack (file names and line numbers) that produced this error:
+ ['C:\Users\SBV\Desktop\6dof\models\simulation_context.m'] [8]
+ ['C:\Users\SBV\Desktop\6dof\models\controller_sfun.m'] [3]
+ ['C:\Users\SBV\Desktop\6dof\scripts\build_model.m'] [15]
+ ['C:\Users\SBV\Desktop\6dof\scripts\smoke_test.m'] [5]
+
+Error in smoke_test (line 5)
+build_model(cfg);
+^^^^^^^^^^^^^^^^^ - Show complete stack trace
+Caused by:
+    Error using build_model (line 15)
+    Unrecognized field name "controller". - Show complete stack trace
+} 
+[Warning: Unable to close the model 'six_dof_control' because it has been changed. To save changes, use close_system('six_dof_control',1). To discard changes, use
+close_system('six_dof_control',0).] 
+[Warning: Save contents of model workspace before closing?
+
+ The model workspace's data source is file "".] 
+ROBOT VALIDATION
+--------------------
+Robot: (8 bodies)
+
+ Idx            Body Name                 Joint Name                 Joint Type            Parent Name(Idx)   Children Name(s)
+ ---            ---------                 ----------                 ----------            ----------------   ----------------
+   1            link_base                world_joint                      fixed                    world(0)   link1(2)  
+   2                link1                     joint1                   revolute                link_base(1)   link2(3)  
+   3                link2                     joint2                   revolute                    link1(2)   link3(4)  
+   4                link3                     joint3                   revolute                    link2(3)   link4(5)  
+   5                link4                     joint4                   revolute                    link3(4)   link5(6)  
+   6                link5                     joint5                   revolute                    link4(5)   link6(7)  
+   7                link6                     joint6                   revolute                    link5(6)   study_payload(8)  
+   8        study_payload        study_payload_fixed                      fixed                    link6(7)   
+--------------------
+      minimumMassMatrixEigenvalue: 1.3566e-04
+          massMatrixSymmetryError: 0
+              inverseForwardError: 4.9405e-14
+    potentialGradientGravityError: 7.0879e-09
+         payloadAffineTorqueError: 1.0658e-14
+                    homeTransform: [4×4 double]
+                           MATLAB: '26.1.0.3346908 (R2026a) Update 5'
+                             seed: 731
+
+ROBOT_VALIDATION_PASSED
+MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\six_dof_control.slx
+SMOKE_TEST_PASSED: 28.792s wall, 401 samples, max error 0.08106 rad

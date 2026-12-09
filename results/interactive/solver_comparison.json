@@ -1,0 +1,32 @@
+[
+  {
+    "solver": "ode3",
+    "step_s": 0.005,
+    "simDuration_s": 5,
+    "wallDuration_s": 15.0303036,
+    "maxStateDifference": 0,
+    "maxTorqueDifference_Nm": 0,
+    "finite": true,
+    "stopGuard": 0
+  },
+  {
+    "solver": "ode3",
+    "step_s": 0.01,
+    "simDuration_s": 5,
+    "wallDuration_s": 6.8708794,
+    "maxStateDifference": 0.00075130902924053222,
+    "maxTorqueDifference_Nm": 6.0147226150775168E-6,
+    "finite": true,
+    "stopGuard": 0
+  },
+  {
+    "solver": "ode4",
+    "step_s": 0.01,
+    "simDuration_s": 5,
+    "wallDuration_s": 8.0068118,
+    "maxStateDifference": 0.001278525912877089,
+    "maxTorqueDifference_Nm": 1.296583856209778E-5,
+    "finite": true,
+    "stopGuard": 0
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "matlab": "26.1.0.3346908 (R2026a) Update 5",
+  "checks": [
+    {
+      "name": "FK vs rigidBodyTree getTransform",
+      "status": "PASS",
+      "detail": "max diff 3.33e-16"
+    },
+    {
+      "name": "inverseDynamics vs xarm6_dynamics (as_implemented)",
+      "status": "PASS",
+      "detail": "max |diff| 4.26e-14 N*m"
+    },
+    {
+      "name": "inverseDynamics vs xarm6_dynamics (physical)",
+      "status": "FAIL",
+      "detail": "max |diff| 2.17e-01 N*m"
+    },
+    {
+      "name": "plant mass-affine acceleration vs forwardDynamics",
+      "status": "PASS",
+      "detail": "max |ddq diff| 2.27e-12 rad/s^2"
+    },
+    {
+      "name": "Simulink Cartesian move, controller 1, payload 1.5 kg",
+      "status": "PASS",
+      "detail": "TCP err 0.0010 m, min clearance 0.019 m, torque ratio 0.78, est 0.00 kg"
+    },
+    {
+      "name": "Simulink Cartesian move, controller 2, payload 1.5 kg",
+      "status": "FAIL",
+      "detail": "TCP err 0.0110 m, min clearance 0.019 m, torque ratio 0.63, est 0.00 kg"
+    },
+    {
+      "name": "Simulink Cartesian move, controller 3, payload 1.5 kg",
+      "status": "PASS",
+      "detail": "TCP err 0.0000 m, min clearance 0.019 m, torque ratio 0.63, est 1.50 kg"
+    }
+  ]
+}

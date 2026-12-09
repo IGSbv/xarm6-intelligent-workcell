@@ -1,0 +1,15 @@
+{Error using Simulink.scopes.TimeScopeConfigurator/set.MaxDataPoints
+Invalid setting in Scope block 'Joint_angles_scope' for parameter 'MaxDataPoints'
+
+Error in build_live_model (line 115)
+    if isprop(sc,'MaxDataPoints'), sc.MaxDataPoints=3000; end
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ - Show complete stack trace
+Caused by:
+    Error using Simulink.scopes.TimeScopeConfigurator/set.MaxDataPoints
+    Parameter value must be character vector or string. - Show complete stack trace
+} 
+[Warning: Unable to close the model 'xarm6_live_control' because it has been changed. To save changes, use close_system('xarm6_live_control',1). To discard changes, use
+close_system('xarm6_live_control',0).] 
+[Warning: Save contents of model workspace before closing?
+
+ The model workspace's data source is file "".] 

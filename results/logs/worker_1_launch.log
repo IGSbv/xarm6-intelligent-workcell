@@ -1,0 +1,34 @@
+Project C:\Users\SBV\Desktop\6dof | MATLAB 26.1.0.3346908 (R2026a) Update 5 | seed 731
+REUSE nominal_no_payload_PID
+REUSE nominal_no_payload_PID_gravity
+REUSE nominal_no_payload_Computed_torque
+REUSE nominal_no_payload_Estimated_payload_CTC
+WORKER 1 RUN payload_2kg_PID
+DONE payload_2kg_PID meanRMSE 0.0226919 maxError 0.236678 sat 0 massError NaN wall 37.1s
+WORKER 1 RUN payload_2kg_PID_gravity
+DONE payload_2kg_PID_gravity meanRMSE 0.0147744 maxError 0.152154 sat 0 massError NaN wall 39.3s
+WORKER 1 RUN payload_2kg_Computed_torque
+DONE payload_2kg_Computed_torque meanRMSE 0.0410093 maxError 0.239383 sat 0 massError NaN wall 43.0s
+WORKER 1 RUN payload_2kg_Estimated_payload_CTC
+DONE payload_2kg_Estimated_payload_CTC meanRMSE 0.00909519 maxError 0.190146 sat 0.0016667 massError 0.0001347 wall 45.3s
+WORKER 1 RUN wrong_nominal_payload_PID
+DONE wrong_nominal_payload_PID meanRMSE 0.0226919 maxError 0.236678 sat 0 massError NaN wall 28.5s
+WORKER 1 RUN wrong_nominal_payload_PID_gravity
+DONE wrong_nominal_payload_PID_gravity meanRMSE 0.00823252 maxError 0.0848039 sat 0 massError NaN wall 37.1s
+WORKER 1 RUN wrong_nominal_payload_Computed_torque
+DONE wrong_nominal_payload_Computed_torque meanRMSE 0.00701161 maxError 0.0354732 sat 0 massError NaN wall 42.5s
+WORKER 1 RUN wrong_nominal_payload_Estimated_payload_CTC
+DONE wrong_nominal_payload_Estimated_payload_CTC meanRMSE 0.000735429 maxError 0.0155472 sat 0 massError 5.3767e-06 wall 46.0s
+WORKER 1 RUN reduced_torque_limits_PID
+DONE reduced_torque_limits_PID meanRMSE 0.0713904 maxError 1.00869 sat 0.29958 massError NaN wall 27.4s
+WORKER 1 RUN reduced_torque_limits_PID_gravity
+DONE reduced_torque_limits_PID_gravity meanRMSE 0.0660298 maxError 0.983496 sat 0.32458 massError NaN wall 39.5s
+WORKER 1 RUN reduced_torque_limits_Computed_torque
+DONE reduced_torque_limits_Computed_torque meanRMSE 0.439903 maxError 1.89168 sat 0.25833 massError NaN wall 40.7s
+WORKER 1 RUN reduced_torque_limits_Estimated_payload_CTC
+DONE reduced_torque_limits_Estimated_payload_CTC meanRMSE 0.471775 maxError 2.11222 sat 0.26083 massError 0.032696 wall 44.0s
+WORKER 1 RUN plant_parameter_mismatch_PID
+DONE plant_parameter_mismatch_PID meanRMSE 0.0231459 maxError 0.239698 sat 0 massError NaN wall 31.6s
+WORKER 1 RUN plant_parameter_mismatch_PID_gravity
+DONE plant_parameter_mismatch_PID_gravity meanRMSE 0.0150999 maxError 0.156027 sat 0 massError NaN wall 36.4s
+WORKER 1 RUN plant_parameter_mismatch_Computed_torque

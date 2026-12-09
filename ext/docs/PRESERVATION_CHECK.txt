@@ -1,0 +1,14 @@
+Original upload: 476 files
+Byte-identical in final project: 462
+Modified (documentation corrections from the live-control turn plus extension notes): 4
+  M 6dof/docs/interactive_control.md
+  M 6dof/PROGRESS.md
+  M 6dof/README.md
+  M 6dof/scripts/package_live_control.py
+Left out of the final ZIP to limit size: 10
+  - 6dof/deliverables/6dof_control_project.zip
+  - 6dof/docs/__pycache__/build_results_report.cpython-312.pyc
+  - 6dof/robot/__pycache__/build_xarm6_urdf.cpython-312.pyc
+  - 6dof/robot/__pycache__/build_xarm6_urdf.cpython-314.pyc
+  - 6dof/slprj/sim/varcache/six_dof_control/checksumOfCache.mat
+  ... (10 entries: the nested research ZIP deliverables/6dof_control_project.zip and the slprj build cache)

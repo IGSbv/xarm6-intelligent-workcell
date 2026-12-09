@@ -1,0 +1,6 @@
+           Duration_s: 12.1000
+            FrameRate: 10
+                Width: 1126
+               Height: 878
+    FirstFrameDecoded: 1
+

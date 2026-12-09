@@ -1,0 +1,10 @@
+LIVE_MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\xarm6_live_control.slx
+LIVE_JOINT_TARGET_CHANGE at 0.413
+LIVE_HOLD at 2.015
+LIVE_MOVE at 3.013
+LIVE_HOME at 3.605
+RUNTIME_TUNING_HOLD_HOME_PASSED, running pace 0.4883
+CONSTRAINT_STOP_PASSED at t=0.02
+LIVE_MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\xarm6_live_control.slx
+LIVE_MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\xarm6_live_control.slx
+LIVE_CONTROL_VERIFICATION_PASSED

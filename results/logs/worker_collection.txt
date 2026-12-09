@@ -1,0 +1,10 @@
+FEASIBILITY_CHECK: 5/40 runs infeasible; these are retained failure outcomes.
+Controller math checks passed: affine residual 3.55e-15 N*m; sensitivity squared 251; aligned anti-windup residual 0 rad*s; PID integral 18.28 -> 16.82; CTC integral independence 0 N*m; limited mass step 0.02 kg.
+SENSITIVITY PID at h=0.0025
+SENSITIVITY PID_gravity at h=0.0025
+SENSITIVITY Computed_torque at h=0.0025
+SENSITIVITY Estimated_payload_CTC at h=0.0025
+ANTI_WINDUP_ABLATION PID disabled
+EXPERIMENT_EXECUTION_VERIFICATION_COMPLETE: PASS_WITH_INFEASIBLE_RUNS
+[Warning: The video's width and height has been padded to be a multiple of two as required by the H.264 codec.] 
+ALL_EXPERIMENTS_COMPLETE: 40 comparison runs

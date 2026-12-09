@@ -1,0 +1,89 @@
+Project C:\Users\SBV\Desktop\6dof | MATLAB 26.1.0.3346908 (R2026a) Update 5 | seed 731
+DESKTOP INTERACTIVE API PROBE 26.1.0.3346908 (R2026a) Update 5
+FEATURE Simulink_Desktop_Real_Time = 0
+FEATURE Real-Time_Win_Target = 1
+FEATURE xPC_Target = 1
+FEATURE MATLAB_Coder = 1
+FEATURE Real-Time_Workshop = 1
+  0×1 CompilerConfiguration array with properties:
+
+    Name
+    Manufacturer
+    Language
+    Version
+    Location
+    ShortName
+    Priority
+    Details
+    LinkerName
+    LinkerVersion
+    MexOpt
+
+    {'simulink_hmi_blocks/Automotive Indicator Lamps'}
+    {'simulink_hmi_blocks/Basic Shape Icons'         }
+    {'simulink_hmi_blocks/Callback Button'           }
+    {'simulink_hmi_blocks/Check Box'                 }
+    {'simulink_hmi_blocks/Combo Box'                 }
+    {'simulink_hmi_blocks/Customizable Blocks'       }
+    {'simulink_hmi_blocks/Dashboard Scope'           }
+    {'simulink_hmi_blocks/Display'                   }
+    {'simulink_hmi_blocks/Edit'                      }
+    {'simulink_hmi_blocks/Gauge'                     }
+    {'simulink_hmi_blocks/Half Gauge'                }
+    {'simulink_hmi_blocks/Knob'                      }
+    {'simulink_hmi_blocks/Lamp'                      }
+    {'simulink_hmi_blocks/Linear Gauge'              }
+    {'simulink_hmi_blocks/MultiStateImage'           }
+    {'simulink_hmi_blocks/Push Button'               }
+    {'simulink_hmi_blocks/Quarter Gauge'             }
+    {'simulink_hmi_blocks/Radio Button'              }
+    {'simulink_hmi_blocks/Rocker Switch'             }
+    {'simulink_hmi_blocks/Rotary Switch'             }
+    {'simulink_hmi_blocks/Slider'                    }
+    {'simulink_hmi_blocks/Slider Switch'             }
+    {'simulink_hmi_blocks/Toggle Switch'             }
+    {'simulink_hmi_blocks/Wireless Icons'            }
+
+BLOCK Slider
+    {'LabelPosition'        }
+    {'Binding'              }
+    {'ShowInitialText'      }
+    {'ShowPropertyInspector'}
+    {'ScaleType'            }
+    {'Limits'               }
+
+     0    -1   100
+
+BLOCK Rocker Switch
+    {'LabelPosition'        }
+    {'Binding'              }
+    {'ShowInitialText'      }
+    {'ShowPropertyInspector'}
+    {'States'               }
+
+BLOCK Display
+    {'LabelPosition'        }
+    {'Binding'              }
+    {'ShowInitialText'      }
+    {'ShowPropertyInspector'}
+    {'Format'               }
+    {'Alignment'            }
+    {'Opacity'              }
+    {'Layout'               }
+    {'FormatString'         }
+    {'GridColor'            }
+    {'ShowGrid'             }
+
+BLOCK Lamp
+    {'LabelPosition'        }
+    {'Binding'              }
+    {'ShowInitialText'      }
+    {'ShowPropertyInspector'}
+    {'ColorDefault'         }
+    {'StateColors'          }
+    {'Opacity'              }
+
+SLIDER_BINDING_PASSED
+PACING_CONFIG_PASSED
+    {1×2 cell}    {[0 1]}
+

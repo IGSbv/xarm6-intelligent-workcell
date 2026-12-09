@@ -1,0 +1,35 @@
+MATLAB_EXECUTION_CONFIRMED
+Version: 26.1.0.3346908 (R2026a) Update 5
+Release: 2026a
+Computer: PCWIN64
+Root: C:\Program Files\MATLAB\R2026a
+  1×116 struct array with fields:
+
+    Name
+    Version
+    Release
+    Date
+
+LICENSE MATLAB = 1
+LICENSE SIMULINK = 1
+LICENSE Robotics_System_Toolbox = 1
+LICENSE Simscape = 1
+LICENSE SimMechanics = 1
+LICENSE Control_Toolbox = 1
+FUNCTION sim: built-in (C:\Program Files\MATLAB\R2026a\toolbox\simulink\engine\mi\sim)
+FUNCTION new_system: built-in (C:\Program Files\MATLAB\R2026a\toolbox\simulink\core\api\new_system)
+FUNCTION rigidBodyTree: C:\Program Files\MATLAB\R2026a\toolbox\robotics\robotmanip\rigidBodyTree.m
+FUNCTION importrobot: C:\Program Files\MATLAB\R2026a\toolbox\robotics\robotmanip\importrobot.m
+FUNCTION massMatrix: 
+FUNCTION inverseDynamics: 
+FUNCTION forwardDynamics: 
+FUNCTION velocityProduct: 
+FUNCTION gravityTorque: 
+FUNCTION inverseKinematics: C:\Program Files\MATLAB\R2026a\toolbox\robotics\robotmanip\inverseKinematics.m
+FUNCTION geometricJacobian: 
+FUNCTION ss: C:\Program Files\MATLAB\R2026a\toolbox\control\ctrlmodels\@ss\ss.m
+FUNCTION smimport: C:\Program Files\MATLAB\R2026a\toolbox\physmod\sm\import\m\smimport.m
+BLOCK simulink/User-Defined Functions/S-Function: S-Function
+BLOCK simulink/Continuous/Integrator: Integrator
+BLOCK simulink/Sinks/To Workspace: ToWorkspace
+BLOCK simulink/Discrete/Zero-Order Hold: ZeroOrderHold

@@ -1,0 +1,14 @@
+Project C:\Users\SBV\Desktop\6dof | MATLAB 26.1.0.3346908 (R2026a) Update 5 | seed 731
+MASS_MATRIX_DIAG     0.2581    0.5801    0.4658    0.0038    0.0116    0.0001
+
+GRAVITY    -0.0000   -6.6783  -12.4769   -0.1515   -1.0713    0.0022
+
+[Warning: The model name 'six_dof_control' is shadowing another name in the MATLAB workspace or path. Type "which -all six_dof_control" at the command line to find the other uses
+of this name. You should change the name of the model to avoid problems.] 
+[> In build_model (line 7)
+In diagnose_smoke (line 6)] 
+MODEL_BUILT C:\Users\SBV\Desktop\6dof\models\six_dof_control.slx
+DIAG mode1 wall12.94 maxerr0.58885 mhat0 sat0
+DIAG mode2 wall11.08 maxerr0.047871 mhat0 sat0
+DIAG mode3 wall12.03 maxerr0.0035661 mhat0 sat0
+DIAG mode4 wall12.92 maxerr0.0036424 mhat0.0002877 sat0

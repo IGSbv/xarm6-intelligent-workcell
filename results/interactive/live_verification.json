@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "nativeSliderBindings": 6,
+  "runtimeTuningEvents": 4,
+  "allSixJointsMoved": true,
+  "holdAndHome": "PASS",
+  "homeMaxError_rad": 0.00034603921446574315,
+  "simulationDuration_s": 8,
+  "requestedPacingRate": 1,
+  "observedRunningPace": 0.69815830737870044,
+  "observedPaceAfter1s": 0.742755948059864,
+  "controllerSampleTime_s": 0.02,
+  "plantIntegrationStep_s": 0.01,
+  "maxActualSpeed_rad_s": 0.24244120756145116,
+  "maxTrackingError_deg": 0.27791599375653536,
+  "governorMaxSpeed_rad_s": 0.35,
+  "governorMaxAccel_rad_s2": 0.60000000000000053,
+  "constraintStopTest": "PASS",
+  "graphicsRunWallTime_s": 24.3813924,
+  "graphicsObservedPaceAfter1s": 0.7875968861277336,
+  "live3DView": "PASS"
+}
